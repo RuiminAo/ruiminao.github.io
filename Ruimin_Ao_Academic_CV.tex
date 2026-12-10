@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[british]{babel}
+\usepackage{lmodern}
+\usepackage[final]{microtype}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{needspace}
+\usepackage{tabularx}
+\usepackage{array}
+\geometry{top=1.55cm,bottom=1.55cm,left=1.85cm,right=1.85cm}
+\definecolor{ink}{HTML}{142B42}
+\definecolor{slate}{HTML}{49596C}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\linespread{1.075}
+\setlist[itemize]{topsep=2pt,partopsep=0pt,itemsep=2pt,parsep=0pt,leftmargin=1.4em}
+\titleformat{\section}{\normalsize\bfseries\color{ink}}{}{0pt}{}[\vspace{-4pt}\color{ink!40}\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{7pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill\textcolor{slate}{#2}\par}
+\newcommand{\paper}[2]{\textbf{#1}\if\relax\detokenize{#2}\relax\else\quad\textit{#2}\fi\par}
+\newcommand{\smallspace}{\par\vspace{6pt}}
+\begin{document}
+\begin{center}
+{\fontsize{20}{22}\selectfont\bfseries\color{ink} Ruimin Ao}\\[4pt]
+Department of Economics, University College London\\[3pt]
+\href{mailto:r.ao@ucl.ac.uk}{r.ao@ucl.ac.uk}\quad\textcolor{slate}{\textbar}\quad\href{https://ruiminao.com/}{ruiminao.com}
+\end{center}
+\vspace{-4pt}
+
+\section*{Education}
+\entry{PhD in Economics, University College London}{2020--2027 (expected)}
+\entry{MRes in Economics, University College London}{2019--2020}
+\entry{MSc in Economics (Distinction), University of Warwick}{2018--2019}
+\entry{BSc in Economics (Honours), University of Nottingham Ningbo China}{2014--2018}
+
+\section*{Research Fields}
+Health economics, industrial organisation, applied microeconomics, labour economics.
+
+\section*{References}
+{\small
+\begin{minipage}[t]{0.32\linewidth}
+\textbf{Marcos Vera-Hern\'andez}\\
+Professor of Economics\\
+University College London\\
+\href{mailto:m.vera@ucl.ac.uk}{m.vera@ucl.ac.uk}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}
+\textbf{\'Aureo de Paula}\\
+Professor of Economics\\
+University College London\\
+\href{mailto:a.paula@ucl.ac.uk}{a.paula@ucl.ac.uk}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}
+\textbf{Val\'erie Lechene}\\
+Professor of Economics\\
+University College London\\
+\href{mailto:v.lechene@ucl.ac.uk}{v.lechene@ucl.ac.uk}
+\end{minipage}
+}
+
+\section*{Job-Market Paper}
+\paper{Behaviour Under Addiction: Dynamic Choice Between Smoking and Vaping.}{}
+Policies that discourage e-cigarette use can inadvertently increase cigarette consumption when the products are substitutes. I develop and estimate a dynamic discrete--continuous model of joint cigarette and e-cigarette demand with two product-specific addiction stocks. Households choose whether to purchase each product and how much to buy. I estimate the model by maximum likelihood using 2019--2024 NielsenIQ household panel data. To make estimation feasible, I designed, implemented and trained a surrogate neural network that approximates continuation values across states and parameter values. Price responsiveness falls with addiction, with non-addicted consumers reacting most strongly. Counterfactual bans reveal sharply asymmetric substitution. An e-cigarette ban shifts approximately one-third of vapers to smoking, while a cigarette ban leads most smokers to abstain rather than switch to vaping.
+
+\section*{Research in Progress}
+\paper{The Impact of Discount Retail Stores on Household Consumption and Wellbeing: Evidence from the UK.}{}
+Using UK Kantar and Understanding Society data, I evaluate how discount-retailer entry affects store choice, the nutritional profile of household purchases and wellbeing. The analysis uses doubly robust difference-in-differences and random forest methods. Households change where they shop, but I do not detect a corresponding change in the nutritional profile of purchases or reported wellbeing.
+\smallspace
+\paper{When Climate Change Scrambles Food Prices, Who Sacrifices Nutrition?}{}
+\smallspace
+\paper{Health Shock and Health Investment Through Network.}{}
+
+\section*{Research Appointments and Affiliations}
+\entry{Visiting PhD Student, Institute for Fiscal Studies}{2023--present}
+\entry{Research Assistant to Prof. Marcos Vera-Hern\'andez, UCL}{2022--2026}
+Responsible for research data construction and econometric analysis, including variable definition, investigation of inconsistent or misreported observations, and selection of appropriate empirical methods. Contributed to research design.
+
+\section*{Conferences and Workshops}
+\textbf{2026}\quad 33rd European Workshop on Econometrics and Health Economics (Vienna), American Society of Health Economists (ASHEcon) Annual Conference (Minneapolis), Armenian Economic Association Annual Meeting (Yerevan), Econometric Society European Winter Meeting (Warsaw).\\[3pt]
+\textbf{2025}\quad UCL PhD Applied Research Day.
+
+\section*{Teaching Experience}
+\entry{Teaching Assistant, MSc Health Economics, UCL}{2021--present}
+Course lecturer: Prof. Marcos Vera-Hern\'andez.\par
+\smallspace
+\entry{Teaching Assistant, BSc Topics in Household Economics, UCL}{2023--present}
+Course lecturer: Prof. Val\'erie Lechene.\par
+\smallspace
+\entry{Teaching Assistant, BSc Applied Economics, UCL}{2020--2023}
+Course lecturer: Dr Dunli Li.\par
+\smallspace
+\entry{Teaching Assistant, BSc Quantitative Economics and Econometrics, UCL}{2020--2021}
+Course lecturers: Dennis Kristensen, \'Aureo de Paula and Kirill Borusyak.\par
+\smallspace
+\entry{Teaching Assistant Training Workshop, UCL (co-organiser)}{2026}
+With Prof. Val\'erie Lechene.
+
+\section*{Academic Service}
+Referee, \textit{Journal of Health Economics}.
+
+\section*{Honours and Awards}
+\entry{Best Teaching Assistant, first-year undergraduate module, UCL}{2022, 2023}
+\entry{Outstanding Graduate, Government of Zhejiang Province, China}{2018}
+\entry{Outstanding Student Leader, University of Nottingham Ningbo China}{2018}
+\entry{Head's Scholarship, University of Nottingham Ningbo China}{2017}
+Additional undergraduate awards and scholarships at University of Nottingham Ningbo China, 2014--2017.
+
+\section*{Methods, Software and Languages}
+\textbf{Methods:} Structural estimation, dynamic modelling, causal inference, neural networks, random forests.\\[2pt]
+\textbf{Software:} Stata, R, Python, Matlab, \LaTeX.\\[2pt]
+\textbf{Data access:} ONS Secure Lab Accredited Researcher.\\[2pt]
+\textbf{Languages:} Mandarin (native), English (fluent).
+
+\end{document}
