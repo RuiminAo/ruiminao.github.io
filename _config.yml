@@ -34,3 +34,7 @@ plugins:
 
 exclude:
   - papers/README.md
+  - index.html               # theme's blog-post list; the home page is index.md
+
+sass:                        # hide Dart Sass deprecation warnings from the theme's old syntax
+  silence_deprecations: [import, global-builtin, slash-div, color-functions]
